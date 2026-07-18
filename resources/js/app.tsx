@@ -6,7 +6,7 @@ import { createRoot } from 'react-dom/client';
 
 createInertiaApp({
     resolve: name =>
-        import(`./pages/${name}.tsx`),
+        import(`./Pages/${name}.tsx`),
 
     setup({ el, App, props }) {
         createRoot(el).render(
